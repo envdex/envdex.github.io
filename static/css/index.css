@@ -149,6 +149,7 @@ a { color: inherit; }
   border: 1px solid transparent;
   border-radius: 0.55rem;
   padding: 0.58rem 0.95rem;
+  font-family: inherit;
   font-size: 0.9rem;
   font-weight: 680;
   text-decoration: none;
@@ -160,7 +161,7 @@ a { color: inherit; }
   color: var(--surface);
 }
 
-.button-primary:hover { background: var(--green); }
+.button-primary:not(:disabled):hover { background: var(--green); }
 
 .button-secondary {
   border-color: #c8d7c7;
@@ -573,7 +574,15 @@ tbody td, thead th:not(:first-child) { text-align: right; }
 
 .site-footer { border-top: 1px solid var(--line); }
 .site-footer .brand { font-size: 1.1rem; }
-.site-footer .footer-inner > a:last-child { font-size: 0.88rem; font-weight: 650; }
+.footer-paper {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 650;
+}
 
 @media (max-width: 950px) {
   .hero { gap: 1.75rem; }
